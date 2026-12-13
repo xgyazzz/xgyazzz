@@ -15,3 +15,4 @@ Currently building automated evaluation pipelines, learning software architectur
 
 ## Featured Projects
 - **[agentops-rubric-evaluator](https://github.com/xgyazzz/agentops-rubric-evaluator)** — A modular AgentOps pipeline for rubric-based document evaluation with PII redaction, pluggable LLM providers, Docker support, and GitHub Actions CI.
+- **[epidemiology-ml-benchmark](https://github.com/xgyazzz/epidemiology-ml-benchmark)** — Reproducible epidemiology & ML benchmark comparing MAR missing-data imputation (Median / KNN / MICE) and 5-year T2DM risk prediction models (Logistic Regression / Random Forest / HistGradientBoosting) with Docker and GitHub Actions CI.
