@@ -7,4 +7,3 @@
 ## 公開しているもの
 
 - [日報管理アプリ](https://github.com/xgyazzz/team-worklog)　チームの作業時間をGoogleスプレッドシートに記録し、登録や取り消しをSlackに通知します。
-- [健診データの集計](https://github.com/xgyazzz/health-checkup-summary)　架空の120人分のCSVを読み、年代別の人数と割合を出すPythonの練習です。
